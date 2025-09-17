@@ -1,0 +1,30 @@
+======================================================
+					Student Information System
+			======================================================
+					1. Create Student Table
+					2. Add New Student
+					3. Delete Student
+					4. Update Student Details
+					5. Search Single Student Details
+					6. View All Student Details
+					7. Exit
+			======================================================
+				Enter UR Choice:
+			======================================================
+File System
+-----------------------
+1. StudentProjectMenu.py<--File Name and Module Name
+	    menu()
+2. StudentProjectCreateTable.py<----File Name and Module name
+       createtablestudent()
+3. StudentProjectAdd.py<--File Name and Module Name
+		recordadd()
+4. StudentProjectDelete.py<--File Name and Module Name
+		recorddelete()
+5. StudentProjectUpdate.py<-----File Name and Module Name
+        updatedata()
+6. StudentProjectSearch.py<-----File Name and Module Name
+        detailsearch()
+7. StudentDetailsProjectView.py<--File Name and Module Name
+		viewstudentdata()
+8. StudentProjectMainFile.py (Main program)
